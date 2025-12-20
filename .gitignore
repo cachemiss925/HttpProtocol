@@ -416,3 +416,85 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+
+# =========================
+# Go build artifacts
+# =========================
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+*.a
+
+# =========================
+# Go workspace / tooling
+# =========================
+go.work
+go.work.sum
+
+# =========================
+# Go coverage & profiling
+# =========================
+*.cover
+coverage.out
+coverage.txt
+cpu.prof
+mem.prof
+profile.out
+
+# =========================
+# Vendor (optional)
+# =========================
+# Uncomment if you do NOT commit vendor/
+# vendor/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Environment variables
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# OS generated files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Editor / IDE
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# =========================
+# Neovim
+# =========================
+.nvim/
+.nvimrc
+.lazy-lock.json
+
+# =========================
+# Debugging
+# =========================
+__debug_bin
+debug
+debug.test
+
+# =========================
+# Dependency caches
+# =========================
+.gopath/
+
