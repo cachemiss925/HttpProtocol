@@ -1,2 +1,2 @@
 # HttpProtocol
-Http protocol in c#
+Http protocol in go
